@@ -1,0 +1,576 @@
+.light{
+    background-color: #999898;
+}
+
+.light .header p{
+    color: #BD0000;
+}
+
+.light .header{
+    border-bottom: solid 1px #BD0000;
+}
+
+.light .logo{
+    color: #000000;
+}
+
+.light .logo span{
+    color: #000000;
+}
+
+.light .header a{
+    color: #000000;
+}
+
+.light .btnCV{
+    border: 1px solid #000000;
+    color: #000000;
+}
+
+.light .btnTBG{
+    border: 1px solid #000000; 
+}
+
+.light .lnr-moon{
+    color: #000000; 
+}
+
+.light .apresentacao{
+    color: #000000;
+}
+
+.light .Sobremim{
+    background-color: #bdbaba;
+}
+
+.light .Sobremim h1{
+    color: #BD0000;
+}
+
+.light .Sobremim p{
+    color: #000000;
+}
+
+.light .skills h1{
+    color: #BD0000;
+}
+
+.light .skills .skill{
+    background-color: #676767;
+    color: #BD0000;
+}
+
+.light .projects{
+    background-color: #bdbaba;
+}
+
+.light .projects h1{
+    color: #BD0000;
+}
+
+.light .projects .Github p{
+    color: #000000;
+}
+
+.light .projects .Github button{
+    color: #000000;
+    border: #000000 1px solid;
+}
+
+.light .Contact{
+    background-color: #bdbaba;
+}
+
+.light .Contact h1{
+    color: #BD0000;
+}
+
+.light .Contact form{
+    background-color: #676767;
+    border: 1px solid #BD0000;
+}
+
+.light .Contact .linha1{
+    background-color: #999898;
+    border: 1px solid #BD0000;
+}
+
+.light .Contact .linha2{
+    background-color: #999898;
+    border: 1px solid #BD0000;
+}
+
+.light .rodape{
+    color: #BD0000;
+}
+
+.light .Educacao h1{
+    color: #BD0000;
+}
+
+.light .Educacao .TI{
+   background-color: #676767; 
+}
+
+.light .Educacao p{
+    color: #000000;
+}
+
+
+*{
+    margin: 0;
+    font-family: inter;
+}
+body{
+    background-color: #000000;
+}
+
+a{
+    text-decoration: none;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.header{
+    border-bottom: solid 1px #BD0000;
+    width: 95%;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 32px;
+    margin-bottom: 120px;
+}
+
+.header p{
+    color: #BD0000;
+}
+
+.logo{
+    display: flex;
+    color: #FFFFFF;
+    font-size: 24px;
+    height: 67px;
+    margin-top: -30px;
+    margin-right: 15%;
+}
+
+.logo span{
+    color: #FFFFFF;
+    font-size: 64px;
+}
+
+.nomes{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.nomes span{
+    font-size: 24px;
+}
+
+.ucas{
+    margin-top: 40px;
+    margin-left: -19px;
+}
+
+.archer{
+    margin-top: -33px;
+}
+
+.header p{
+    margin-top: 7px;
+}
+
+.header a{
+    color: #FFFFFF;
+    margin-top: 10px; 
+}
+
+.btnspags{
+    height: 85px;
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btnCVaTBG{
+    display: flex;
+}
+
+.btnCV{
+    width: 193px;
+    height: 54px;
+    margin-left: 150px;
+    border-radius: 20px;
+    border: 1px solid #BD0000;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    margin-top: 15px;
+}
+
+.btnTBG{
+    border-radius: 50%;
+    border: 1px solid #BD0000;
+    width: 40px;
+    height: 40px;
+    margin-top: 24px;
+    margin-left: 30px;
+    margin-right: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.btnTBG img{
+    margin-left: 2px;
+}
+
+.lnr-moon{
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
+.fotoeaprensatacao{
+    display: flex;
+}
+
+.apresentacao{
+    color: #FFFFFF;
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    font-family: lalezar;
+}
+
+.apresentacao p{
+    font-size: 64px;
+    margin: 0;
+    margin-top: 150px;
+}
+
+.apresentacao h1{
+    font-size: 128px;
+    margin: 0;
+    margin-top: -60px;
+}
+
+.apresentacao span{
+    color: #BD0000;
+}
+
+.apresentacao h2{
+    font-size: 40px;
+    margin-top: -60px;
+}
+
+.foto{
+    width: 456px;
+    height: 571px;
+    background-color: #D9D9D9;
+    border-radius: 20px;
+    border: 3px solid #BD0000;
+    margin-left: 50px;
+    margin-bottom: 150px;
+}
+
+.Sobremim{
+    background-color: #0A0A0A;
+    width: 100%;
+    height: 404px;
+    border-top: 1px solid #BD0000;
+    border-bottom: 1px solid #BD0000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Sobremim h1{
+    margin-bottom: 80px;
+    font-size: 30px;
+    color: #FFFFFF;
+/*    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000; */
+    font-family: lalezar;
+}
+
+.Sobremim p{
+    width: 841px;
+    color: #F5F5F5;
+    font-size: 20px;
+}
+
+.skills{
+    width: 100%;
+    height: 404px;
+    border-bottom: 1px solid #BD0000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.skills h1{
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #FFFFFF;
+/*    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000; */
+    font-family: lalezar;
+}
+
+.rowSkills{
+    display: flex;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.skill{
+    width: 263px;
+    height: 86px;
+    background-color: #1E1E1E;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #FF6161;
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.fa-code{
+    margin-top: 35px;
+}
+
+.skill p{
+    margin-top: -10px;
+}
+
+.projects{
+    height: 1204px;
+    width: 100%;
+    border-bottom: 1px solid #BD0000;
+    background-color: #0A0A0A;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.projects h1{
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #FFFFFF;
+/*    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000; */
+    font-family: lalezar;
+}
+
+.projetos{
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    margin-top: 120px;
+}
+
+.Goal21{
+    background-image: url(images/goal21.png);
+    width: 329px;
+    height: 464px;
+    border: 1px solid #BD0000;
+    border-radius: 8%;
+}
+
+.Tulen{
+    background-image: url(images/tulen.png);
+    width: 329px;
+    height: 464px;
+    border: 1px solid #BD0000;
+    border-radius: 8%;
+}
+
+.Bitmap{
+    background-image: url(images/bitmap.png);
+    width: 329px;
+    height: 464px;
+    border: 1px solid #BD0000;
+    border-radius: 8%; 
+}
+
+.Github{
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Github p{
+    color: #FFFFFF;
+}
+
+.Github button{
+    width: 358px;
+    height: 56px;
+    font-size: 28px;
+    background-color: transparent;
+    border: #FFFFFF 1px solid;
+    color: #D9D9D9;
+    border-radius: 20px;
+}
+
+.Educacao{
+    width: 100%;
+    height: 404px;
+    border-bottom: 1px solid #BD0000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Educacao h1{
+    margin-bottom: 80px;
+    font-size: 30px;
+    color: #FFFFFF;
+/*    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000; */
+    font-family: lalezar;
+}
+
+.TI{
+    width: 628px;
+    height: 134px;
+    background-color: #060606;
+    border: 1px solid #BD0000;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.conteudo{
+    width: 350px;
+    height: 50px;
+    margin-left: 20px;
+}
+
+.Educacao h2{
+    font-size: 20px;
+    font-family: inter;
+    color: #FFFFFF;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000;
+}
+
+.Educacao p{
+    font-size: 16px;
+    font-family: inter;
+    color: #FFFFFF;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #1E1E1E;
+    margin-top: -20px;
+}
+
+.status{
+    width: 118px;
+    height: 24px;
+    background-color: #BD0000;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D9D9D9;
+    margin-top: -15px;
+}
+
+.linha3{
+    display: flex;
+}
+
+.linha3 p{
+    margin-left: 15px;
+}
+
+.Contact{
+    height: 718px;
+    width: 100%;
+    border-bottom: 1px solid #BD0000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #0A0A0A;
+}
+
+.Contact h1{
+    margin-bottom: 80px;
+    font-size: 30px;
+    color: #FFFFFF;
+/*    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #BD0000; */
+    font-family: lalezar;
+}
+
+form{
+    background-color: #0A0A0A;
+    border: 1px solid #BD0000;
+    border-radius: 20px;
+    width: 1123px;
+    height: 467px;
+}
+
+.rodape{
+    height: 81px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
+.linha1{
+    width: 509px;
+    height: 57px;
+    background-color: #060606;
+    border: 1px solid #BD0000;
+    border-radius: 20px;
+    margin-top: 45px;
+    margin-left: 25px;
+    font-size: 20px;
+    color: #F5F5F5;
+}
+
+.linha2{
+    width: 1055px;
+    height: 211px;
+    background-color: #060606;
+    border: 1px solid #BD0000;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 25px;
+    font-size: 20px;
+    color: #F5F5F5;
+    
+}
+
+.linha2::placeholder{
+    position: absolute;
+    top: 10px;
+}
+
+#btnsubmit{
+    width: 1055px;
+    height: 57px;
+    background-color: #610C0C; 
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    margin-left: 25px;
+    margin-top: 15px;
+    font-size: 15px;
+}
